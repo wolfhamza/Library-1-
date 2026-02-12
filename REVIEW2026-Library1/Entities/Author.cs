@@ -6,24 +6,28 @@ namespace REVIEW2026_Library1.Entities
 {
     internal class Author
     {
-        public int AuthorPrimaryKey { get; set; }
+        public int AuthorID { get; set; }
         public string AuthorName { get; set; }
 
-        public List<MediaItem> AuthorMediaItemsForeignKeys { get; set; }
+        public List<MediaItem> AuthorMediaItems { get; set; }
 
         public Author()
         {
-            AuthorMediaItemsForeignKeys = new List<MediaItem>();
+            AuthorID = 0;
+            AuthorName = string.Empty;
+            AuthorMediaItems = new List<MediaItem>();
         }
         public Author(string authorName)
         {
+            AuthorID = 0;
             AuthorName = authorName;
-            AuthorMediaItemsForeignKeys = new List<MediaItem>();
+            AuthorMediaItems = new List<MediaItem>();
         }
         public Author(Author author)
         {
+            AuthorID = author.AuthorID;
             AuthorName = author.AuthorName;
-            AuthorMediaItemsForeignKeys = new List<MediaItem>(author.AuthorMediaItemsForeignKeys);
+            AuthorMediaItems = new List<MediaItem>(author.AuthorMediaItems);
         }
 
         public static Author AuthorCreate()
@@ -32,7 +36,7 @@ namespace REVIEW2026_Library1.Entities
         }
         public void AuthorAddMediaItem(MediaItem mediaItem)
         {
-            //AuthorMediaItems.Add(new MediaItem(mediaItem));
+            AuthorMediaItems.Add(new MediaItem(mediaItem));
         }
         public void AuthorUpdate()
         {
