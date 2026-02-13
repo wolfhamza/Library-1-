@@ -38,17 +38,18 @@ namespace REVIEW2026_Library1.Entities
         }
 
         public static MediaItem MediaItemCreate()
-        { 
+        {
+            Console.WriteLine("Create MediaItem from MediaItem Class");
             return new MediaItem(); 
         }
 
-        public void MediaItemEdit()
+        public virtual void MediaItemEdit()
         {
-
+            Console.WriteLine("Edit from MediaItem Class");
         }
-        public void MediaItemDelete() 
+        public virtual void MediaItemDelete() 
         {
-
+            Console.WriteLine("Delete from MediaItem Class");
         }
     }
 }

@@ -1,0 +1,14 @@
+C:\devlopment\cs-projects\REVIEW2026-Library1\REVIEW2026-Library1\obj\Debug\net10.0\REVIEW2026-Library1.GeneratedMSBuildEditorConfig.editorconfig
+C:\devlopment\cs-projects\REVIEW2026-Library1\REVIEW2026-Library1\obj\Debug\net10.0\REVIEW2026-Library1.AssemblyInfoInputs.cache
+C:\devlopment\cs-projects\REVIEW2026-Library1\REVIEW2026-Library1\obj\Debug\net10.0\REVIEW2026-Library1.AssemblyInfo.cs
+C:\devlopment\cs-projects\REVIEW2026-Library1\REVIEW2026-Library1\obj\Debug\net10.0\REVIEW2026-Library1.csproj.CoreCompileInputs.cache
+C:\devlopment\cs-projects\REVIEW2026-Library1\REVIEW2026-Library1\bin\Debug\net10.0\REVIEW2026-Library1.exe
+C:\devlopment\cs-projects\REVIEW2026-Library1\REVIEW2026-Library1\bin\Debug\net10.0\REVIEW2026-Library1.deps.json
+C:\devlopment\cs-projects\REVIEW2026-Library1\REVIEW2026-Library1\bin\Debug\net10.0\REVIEW2026-Library1.runtimeconfig.json
+C:\devlopment\cs-projects\REVIEW2026-Library1\REVIEW2026-Library1\bin\Debug\net10.0\REVIEW2026-Library1.dll
+C:\devlopment\cs-projects\REVIEW2026-Library1\REVIEW2026-Library1\bin\Debug\net10.0\REVIEW2026-Library1.pdb
+C:\devlopment\cs-projects\REVIEW2026-Library1\REVIEW2026-Library1\obj\Debug\net10.0\REVIEW2026-Library1.dll
+C:\devlopment\cs-projects\REVIEW2026-Library1\REVIEW2026-Library1\obj\Debug\net10.0\refint\REVIEW2026-Library1.dll
+C:\devlopment\cs-projects\REVIEW2026-Library1\REVIEW2026-Library1\obj\Debug\net10.0\REVIEW2026-Library1.pdb
+C:\devlopment\cs-projects\REVIEW2026-Library1\REVIEW2026-Library1\obj\Debug\net10.0\REVIEW2026-Library1.genruntimeconfig.cache
+C:\devlopment\cs-projects\REVIEW2026-Library1\REVIEW2026-Library1\obj\Debug\net10.0\ref\REVIEW2026-Library1.dll

@@ -8,7 +8,6 @@ namespace REVIEW2026_Library1.Entities
     {
         public int AuthorID { get; set; }
         public string AuthorName { get; set; }
-
         public List<MediaItem> AuthorMediaItems { get; set; }
 
         public Author()

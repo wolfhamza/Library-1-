@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("REVIEW2026-Library1")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+dd856842879aea50b478af01baa5482d62ae5673")]
 [assembly: System.Reflection.AssemblyProductAttribute("REVIEW2026-Library1")]
 [assembly: System.Reflection.AssemblyTitleAttribute("REVIEW2026-Library1")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
